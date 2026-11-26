@@ -87,151 +87,6 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "Capacitor_THT:C_Radial_D4.0mm_H7.0mm_P1.50mm"
-		(layer "F.Cu")
-		(uuid "26d0db03-5021-4190-a756-c3d550b03435")
-		(at 60.325 96.52 180)
-		(descr "C, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Non-Polar Electrolytic Capacitor")
-		(tags "C Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Non-Polar Electrolytic Capacitor")
-		(property "Reference" "C2"
-			(at 0.75 -3.25 0)
-			(layer "F.SilkS")
-			(uuid "799f2ec2-c4d3-4a3e-9bfb-a0ee3f13afde")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "10 uF"
-			(at 0.75 3.25 0)
-			(layer "F.Fab")
-			(uuid "98631579-98dc-4be5-a18a-2dd5edfbf8cc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3c96002c-e718-4328-94ea-5a10a0ec5ce3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "974cc48a-922d-4c3c-b4e5-c4c2ba2b65ac")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "97361f41-fcb5-44fc-93e3-f28eb2d34042")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "CP_*")
-		(path "/fa2af2f2-e58e-4116-8871-edf25ae5bde8")
-		(sheetname "/")
-		(sheetfile "esp-clock.kicad_sch")
-		(attr through_hole)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0.75 0)
-			(end 2.87 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "f546ef9d-6679-4bde-94cd-cfd33a3096d6")
-		)
-		(fp_circle
-			(center 0.75 0)
-			(end 3 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "489727ff-9610-4800-9593-3afd3292e48e")
-		)
-		(fp_circle
-			(center 0.75 0)
-			(end 2.75 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "9a6d9a3e-e801-4893-af7c-c84f2a702a05")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0.75 0 0)
-			(layer "F.Fab")
-			(uuid "f68ce14c-5556-43c4-8fa6-57558a7416a4")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 0 0 180)
-			(size 1.2 1.2)
-			(drill 0.6)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(U1-3V3_OUT)")
-			(pintype "passive")
-			(uuid "11f93fa6-7dfa-4417-9699-cd7c3ba68f57")
-		)
-		(pad "2" thru_hole circle
-			(at 1.5 0 180)
-			(size 1.2 1.2)
-			(drill 0.6)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(U1-GND)")
-			(pintype "passive")
-			(uuid "0dbb1e9e-ad8e-4ab4-950c-a84384f8a021")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D4.0mm_H7.0mm_P1.50mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "XIAO:XIAO-14P-Add-On"
 		(layer "F.Cu")
 		(uuid "5ecffd84-85ab-437d-926a-eb8f28158c5b")
@@ -1295,157 +1150,12 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Radial_D4.0mm_H7.0mm_P1.50mm"
-		(layer "F.Cu")
-		(uuid "6957114d-aede-4e72-bb58-03c01419c8c7")
-		(at 60.325 104.775 180)
-		(descr "C, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Non-Polar Electrolytic Capacitor")
-		(tags "C Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Non-Polar Electrolytic Capacitor")
-		(property "Reference" "C1"
-			(at 0.75 -3.25 0)
-			(layer "F.SilkS")
-			(uuid "93c73d45-850f-46d3-b97b-70fd45a30132")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 0.75 3.25 0)
-			(layer "F.Fab")
-			(uuid "2ba57dca-f5ee-4f6b-a1e4-7728949ccb19")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d5819df1-9057-4165-91ce-99222c6f61f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8fd124b5-4858-4364-9672-7d95d7efba7a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3f3fa19d-b8a0-4016-b3a1-d6a6f0b755b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "CP_*")
-		(path "/b60d3989-e571-45bd-b253-0d72ba637d80")
-		(sheetname "/")
-		(sheetfile "esp-clock.kicad_sch")
-		(attr through_hole)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0.75 0)
-			(end 2.87 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "4809d0af-293d-491d-9bbd-a29d4947e474")
-		)
-		(fp_circle
-			(center 0.75 0)
-			(end 3 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "a0738db0-83b2-4961-9582-9dc9bcb1ee73")
-		)
-		(fp_circle
-			(center 0.75 0)
-			(end 2.75 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "70cab88f-9f1f-4daa-8e3e-8a6d59281ed6")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0.75 0 0)
-			(layer "F.Fab")
-			(uuid "581baecd-24ae-4ef4-ae76-283cd5085887")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 0 0 180)
-			(size 1.2 1.2)
-			(drill 0.6)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(U1-3V3_OUT)")
-			(pintype "passive")
-			(uuid "99cbe3b0-d6ba-4ff7-98ba-9a39e5e5715f")
-		)
-		(pad "2" thru_hole circle
-			(at 1.5 0 180)
-			(size 1.2 1.2)
-			(drill 0.6)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(U1-GND)")
-			(pintype "passive")
-			(uuid "b849b2d5-2674-408a-97c8-f410ad204a22")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D4.0mm_H7.0mm_P1.50mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "ECE445L:hiletgo_st7735r"
 		(layer "F.Cu")
 		(uuid "feaae4bb-9627-456f-a251-9c8e0665030f")
 		(at 79.438501 101.663501)
 		(property "Reference" "U2"
-			(at 24.066499 9.461499 0)
+			(at 21.526499 7.556499 0)
 			(layer "F.SilkS")
 			(uuid "0a899516-65bd-48a9-b116-4edebbfaff6d")
 			(effects
@@ -2074,9 +1784,311 @@
 			)
 		)
 	)
+	(footprint "Capacitor_THT:C_Radial_D4.0mm_H7.0mm_P1.50mm"
+		(layer "B.Cu")
+		(uuid "26d0db03-5021-4190-a756-c3d550b03435")
+		(at 60.325 96.52 180)
+		(descr "C, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Non-Polar Electrolytic Capacitor")
+		(tags "C Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Non-Polar Electrolytic Capacitor")
+		(property "Reference" "C2"
+			(at 0.75 3.25 180)
+			(layer "B.SilkS")
+			(uuid "799f2ec2-c4d3-4a3e-9bfb-a0ee3f13afde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "10 uF"
+			(at 0.75 -3.25 180)
+			(layer "B.Fab")
+			(uuid "98631579-98dc-4be5-a18a-2dd5edfbf8cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3c96002c-e718-4328-94ea-5a10a0ec5ce3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "974cc48a-922d-4c3c-b4e5-c4c2ba2b65ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "97361f41-fcb5-44fc-93e3-f28eb2d34042")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "CP_*")
+		(path "/fa2af2f2-e58e-4116-8871-edf25ae5bde8")
+		(sheetname "/")
+		(sheetfile "esp-clock.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0.75 0)
+			(end 2.87 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "f546ef9d-6679-4bde-94cd-cfd33a3096d6")
+		)
+		(fp_circle
+			(center 0.75 0)
+			(end 3 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "489727ff-9610-4800-9593-3afd3292e48e")
+		)
+		(fp_circle
+			(center 0.75 0)
+			(end 2.75 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "9a6d9a3e-e801-4893-af7c-c84f2a702a05")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.75 0 180)
+			(layer "B.Fab")
+			(uuid "f68ce14c-5556-43c4-8fa6-57558a7416a4")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0 180)
+			(size 1.2 1.2)
+			(drill 0.6)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(U1-3V3_OUT)")
+			(pintype "passive")
+			(uuid "11f93fa6-7dfa-4417-9699-cd7c3ba68f57")
+		)
+		(pad "2" thru_hole circle
+			(at 1.5 0 180)
+			(size 1.2 1.2)
+			(drill 0.6)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(U1-GND)")
+			(pintype "passive")
+			(uuid "0dbb1e9e-ad8e-4ab4-950c-a84384f8a021")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D4.0mm_H7.0mm_P1.50mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_THT:C_Radial_D4.0mm_H7.0mm_P1.50mm"
+		(layer "B.Cu")
+		(uuid "6957114d-aede-4e72-bb58-03c01419c8c7")
+		(at 60.325 104.775 180)
+		(descr "C, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Non-Polar Electrolytic Capacitor")
+		(tags "C Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Non-Polar Electrolytic Capacitor")
+		(property "Reference" "C1"
+			(at 0.75 3.25 180)
+			(layer "B.SilkS")
+			(uuid "93c73d45-850f-46d3-b97b-70fd45a30132")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "100 nF"
+			(at 0.75 -3.25 180)
+			(layer "B.Fab")
+			(uuid "2ba57dca-f5ee-4f6b-a1e4-7728949ccb19")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d5819df1-9057-4165-91ce-99222c6f61f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8fd124b5-4858-4364-9672-7d95d7efba7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3f3fa19d-b8a0-4016-b3a1-d6a6f0b755b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "CP_*")
+		(path "/b60d3989-e571-45bd-b253-0d72ba637d80")
+		(sheetname "/")
+		(sheetfile "esp-clock.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0.75 0)
+			(end 2.87 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "4809d0af-293d-491d-9bbd-a29d4947e474")
+		)
+		(fp_circle
+			(center 0.75 0)
+			(end 3 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "a0738db0-83b2-4961-9582-9dc9bcb1ee73")
+		)
+		(fp_circle
+			(center 0.75 0)
+			(end 2.75 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "70cab88f-9f1f-4daa-8e3e-8a6d59281ed6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.75 0 180)
+			(layer "B.Fab")
+			(uuid "581baecd-24ae-4ef4-ae76-283cd5085887")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0 180)
+			(size 1.2 1.2)
+			(drill 0.6)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(U1-3V3_OUT)")
+			(pintype "passive")
+			(uuid "99cbe3b0-d6ba-4ff7-98ba-9a39e5e5715f")
+		)
+		(pad "2" thru_hole circle
+			(at 1.5 0 180)
+			(size 1.2 1.2)
+			(drill 0.6)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(U1-GND)")
+			(pintype "passive")
+			(uuid "b849b2d5-2674-408a-97c8-f410ad204a22")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D4.0mm_H7.0mm_P1.50mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(gr_rect
 		(start 55.88 74.295)
-		(end 104.775 128.905)
+		(end 102.87 128.905)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2084,6 +2096,18 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "34a5ef8b-b6c6-49a7-bd3c-0fb355f0de16")
+	)
+	(gr_text "apoorav <3"
+		(at 101.6 127.635 0)
+		(layer "B.SilkS")
+		(uuid "5724d570-e211-45fa-920c-ea7a8aac2ea1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
 	)
 	(segment
 		(start 60.325 104.775)
