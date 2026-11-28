@@ -95,7 +95,7 @@
 			(at -0.01 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "473a7563-262f-41ae-a8d7-3913df8bd648")
+			(uuid "7d48dd5c-ada8-44ae-a00e-9f968bb2e171")
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -108,7 +108,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bec714a1-2256-4e45-aa17-91ae4bb1fac6")
+			(uuid "cdbe9f4d-d84d-44f3-8a20-b76e6d674683")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -121,7 +121,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5cfede77-88fb-4c13-85b5-1fcfe0e496ad")
+			(uuid "ba9cd44b-aa80-428c-b4f1-293a86e77229")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -130,15 +130,15 @@
 			)
 		)
 		(property "Reference" "U1"
-			(at -12.065 0 270)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.SilkS")
-			(uuid "7732f490-a4f6-4541-a116-a4b5154a3bd8")
+			(uuid "d45dc3b5-699d-467c-ad57-d7044ee82c17")
 			(effects
 				(font
-					(size 0.635 0.635)
-					(thickness 0.1016)
+					(size 0.8 0.8)
 				)
+				(justify mirror)
 			)
 		)
 		(path "/46b181de-5151-4437-958c-d81e2eaf530a")
@@ -306,50 +306,6 @@
 			(layer "User.1")
 			(uuid "f58c6144-85a8-4e8d-9312-483b588dad53")
 		)
-		(pad "1" smd custom
-			(at 7.62 -8.278 180)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-D0)")
-			(pinfunction "D0_1")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "7823a215-da7d-4a29-9afe-3819f3813f8e")
-		)
-		(pad "1" smd custom
-			(at 7.62 -8.278 180)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-D0)")
-			(pinfunction "D0_1")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "8b7a17e9-c8ce-4640-9af9-dbae095a3dea")
-		)
 		(pad "1" thru_hole circle
 			(at 7.62 -7.72 90)
 			(size 1.4 1.4)
@@ -361,50 +317,6 @@
 			(pintype "passive")
 			(solder_mask_margin 0.0254)
 			(uuid "6e12d908-71bf-43b0-8798-45d2f49afe40")
-		)
-		(pad "2" smd custom
-			(at 5.08 -8.337 180)
-			(size 1.626 1.208)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-D1)")
-			(pinfunction "D1_2")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end 0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "ce81c8f4-0106-4086-bc25-5b0c5e7a970a")
-		)
-		(pad "2" smd custom
-			(at 5.08 -8.337 180)
-			(size 1.626 1.208)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-D1)")
-			(pinfunction "D1_2")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end -0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "39014136-ca50-4d64-b798-1d854cea5a80")
 		)
 		(pad "2" thru_hole circle
 			(at 5.08 -7.62 90)
@@ -418,50 +330,6 @@
 			(solder_mask_margin 0.0254)
 			(uuid "2e16e5f8-55a6-4892-920d-3a96c8438258")
 		)
-		(pad "3" smd custom
-			(at 2.54 -8.278 180)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-D2-Pad3)_1")
-			(pinfunction "D2_3")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "a0ba61df-ef9e-4f6e-b261-68d413322239")
-		)
-		(pad "3" smd custom
-			(at 2.54 -8.278 180)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-D2-Pad3)")
-			(pinfunction "D2_3")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "9169947e-1b67-421e-a23a-c207fde33f73")
-		)
 		(pad "3" thru_hole circle
 			(at 2.54 -7.62 90)
 			(size 1.4 1.4)
@@ -473,50 +341,6 @@
 			(pintype "passive+no_connect")
 			(solder_mask_margin 0.0254)
 			(uuid "e60cc8a8-3002-4138-9682-144ff6f4cb4a")
-		)
-		(pad "4" smd custom
-			(at 0 -8.278 180)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-D3-Pad4)_3")
-			(pinfunction "D3_4")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "fc988690-5407-42da-82ea-1feb5c53321a")
-		)
-		(pad "4" smd custom
-			(at 0 -8.278 180)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-D3-Pad4)_2")
-			(pinfunction "D3_4")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "bb2ff527-fca9-4da9-a9b9-c78a95af5cdf")
 		)
 		(pad "4" thru_hole circle
 			(at 0 -7.62 90)
@@ -530,50 +354,6 @@
 			(solder_mask_margin 0.0254)
 			(uuid "658dafef-0f96-4066-b86e-30d488357073")
 		)
-		(pad "5" smd custom
-			(at -2.54 -8.278 180)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-D4-Pad5)")
-			(pinfunction "D4_5")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "347fa626-c91e-40d1-b466-a2288118528e")
-		)
-		(pad "5" smd custom
-			(at -2.54 -8.278 180)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-D4-Pad5)_2")
-			(pinfunction "D4_5")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "9edbd723-b381-4ecf-8a26-212c03063fb9")
-		)
 		(pad "5" thru_hole circle
 			(at -2.54 -7.62 90)
 			(size 1.4 1.4)
@@ -586,50 +366,6 @@
 			(solder_mask_margin 0.0254)
 			(uuid "4c9a155b-5e6d-4d46-9fac-b42b69de156c")
 		)
-		(pad "6" smd custom
-			(at -5.08 -8.337 180)
-			(size 1.626 1.208)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-D5-Pad6)_1")
-			(pinfunction "D5_6")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end 0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "24380542-2719-4fa4-9932-d983c5109572")
-		)
-		(pad "6" smd custom
-			(at -5.08 -8.337 180)
-			(size 1.626 1.208)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-D5-Pad6)_3")
-			(pinfunction "D5_6")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end -0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "9f11a3b1-db55-4793-9dad-035a8ca5759e")
-		)
 		(pad "6" thru_hole circle
 			(at -5.08 -7.62 90)
 			(size 1.4 1.4)
@@ -641,50 +377,6 @@
 			(pintype "passive+no_connect")
 			(solder_mask_margin 0.0254)
 			(uuid "54f7dfb4-4e3e-4161-87b5-27518216e7b0")
-		)
-		(pad "7" smd custom
-			(at -7.62 -8.278 180)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-D6-Pad7)_1")
-			(pinfunction "D6_7")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "bf4e2ab2-e511-43d5-b17a-991e40c2670b")
-		)
-		(pad "7" smd custom
-			(at -7.62 -8.278 180)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-D6-Pad7)_2")
-			(pinfunction "D6_7")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "dd05e5de-000f-4c07-916b-2dea02cb7fa1")
 		)
 		(pad "7" thru_hole circle
 			(at -7.62 -7.72 90)
@@ -709,50 +401,6 @@
 			(pintype "passive")
 			(uuid "e027be57-4852-460b-a677-4b5a83d7e2be")
 		)
-		(pad "8" smd custom
-			(at -7.62 8.278)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-D7)")
-			(pinfunction "D7_8")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "461087fd-7951-4ba7-84eb-7483a2d752d7")
-		)
-		(pad "8" smd custom
-			(at -7.62 8.278)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-D7)")
-			(pinfunction "D7_8")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "67f2dfe7-1dc4-4c41-8b50-d1471973e77c")
-		)
 		(pad "9" thru_hole circle
 			(at -5.08 7.62 270)
 			(size 1.4 1.4)
@@ -764,50 +412,6 @@
 			(pintype "passive")
 			(solder_mask_margin 0.0254)
 			(uuid "e8c58ed5-cfd8-4fc3-8df1-09cbee2e96cd")
-		)
-		(pad "9" smd custom
-			(at -5.08 8.337)
-			(size 1.626 1.208)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-D8)")
-			(pinfunction "D8_9")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end 0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "78d7a80f-82ad-4d6d-914c-c2bd795d979d")
-		)
-		(pad "9" smd custom
-			(at -5.08 8.337)
-			(size 1.626 1.208)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-D8)")
-			(pinfunction "D8_9")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end -0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "de2dd5e0-7eeb-4401-961a-10e6b6188ee8")
 		)
 		(pad "10" thru_hole circle
 			(at -2.54 7.62 270)
@@ -821,50 +425,6 @@
 			(solder_mask_margin 0.0254)
 			(uuid "cf80085c-31fe-4c92-a585-ebfe0260fc4f")
 		)
-		(pad "10" smd custom
-			(at -2.54 8.278)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-D9-Pad10)")
-			(pinfunction "D9_10")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "3304d398-98ad-45f1-8916-10ff009fa5b8")
-		)
-		(pad "10" smd custom
-			(at -2.54 8.278)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-D9-Pad10)_3")
-			(pinfunction "D9_10")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "f7b4d92c-4bba-4e0c-af3e-5118d8f00157")
-		)
 		(pad "11" thru_hole circle
 			(at 0 7.62 270)
 			(size 1.4 1.4)
@@ -876,50 +436,6 @@
 			(pintype "passive")
 			(solder_mask_margin 0.0254)
 			(uuid "b26502b0-3218-4e0d-96e4-8cd467b8fb1c")
-		)
-		(pad "11" smd custom
-			(at 0 8.278)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-D10)")
-			(pinfunction "D10_11")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "4131e437-2b02-4261-9bca-991739d82f75")
-		)
-		(pad "11" smd custom
-			(at 0 8.278)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-D10)")
-			(pinfunction "D10_11")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "ae3d03f3-2635-45fa-a79f-f44776ba78af")
 		)
 		(pad "12" thru_hole circle
 			(at 2.54 7.62 270)
@@ -933,50 +449,6 @@
 			(solder_mask_margin 0.0254)
 			(uuid "318d4de0-b6e4-439d-a541-7d5adbcecaaf")
 		)
-		(pad "12" smd custom
-			(at 2.54 8.278)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-3V3_OUT)")
-			(pinfunction "3V3_OUT_12")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "2b2d4e8c-f117-49ad-b434-8ee0d7f8d6a6")
-		)
-		(pad "12" smd custom
-			(at 2.54 8.278)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-3V3_OUT)")
-			(pinfunction "3V3_OUT_12")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "924e000d-e1f4-44ec-9082-c991ab6527e3")
-		)
 		(pad "13" thru_hole circle
 			(at 5.08 7.62 270)
 			(size 1.4 1.4)
@@ -989,50 +461,6 @@
 			(solder_mask_margin 0.0254)
 			(uuid "c4c4cd49-22fa-41e3-8913-d7a89f6aea45")
 		)
-		(pad "13" smd custom
-			(at 5.08 8.337)
-			(size 1.626 1.208)
-			(layers "F.Cu" "F.Mask")
-			(net "Net-(U1-GND)")
-			(pinfunction "GND_13")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end 0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "c8378155-c4a9-450a-be12-6b97c89d131f")
-		)
-		(pad "13" smd custom
-			(at 5.08 8.337)
-			(size 1.626 1.208)
-			(layers "B.Cu" "B.Mask")
-			(net "Net-(U1-GND)")
-			(pinfunction "GND_13")
-			(pintype "passive")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.6045)
-					(end -0.813 0.6045)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "7fd2b821-9289-46aa-8d2c-b929cce7bcdc")
-		)
 		(pad "14" thru_hole circle
 			(at 7.62 7.72 270)
 			(size 1.4 1.4)
@@ -1044,50 +472,6 @@
 			(pintype "passive+no_connect")
 			(solder_mask_margin 0.0254)
 			(uuid "761bbb76-3f84-450a-a868-5df982566fe3")
-		)
-		(pad "14" smd custom
-			(at 7.62 8.278)
-			(size 1.626 1.325)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(U1-VBUS-Pad14)_2")
-			(pinfunction "VBUS_14")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end 0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "84f38717-536a-4466-b1b4-db2a07160d59")
-		)
-		(pad "14" smd custom
-			(at 7.62 8.278)
-			(size 1.626 1.325)
-			(layers "B.Cu" "B.Mask")
-			(net "unconnected-(U1-VBUS-Pad14)_3")
-			(pinfunction "VBUS_14")
-			(pintype "passive+no_connect")
-			(solder_mask_margin 0.05)
-			(options
-				(clearance outline)
-				(anchor rect)
-			)
-			(primitives
-				(gr_circle
-					(center 0 0.663)
-					(end -0.813 0.663)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "b2f1b53a-5841-4de2-9b9f-d82b0ba94929")
 		)
 		(embedded_fonts no)
 		(model "${AMZPATH}/3dmodels/AMz3D.3dshapes/XIAO-nRF52840 v15.step"
@@ -1155,7 +539,7 @@
 		(uuid "feaae4bb-9627-456f-a251-9c8e0665030f")
 		(at 79.438501 101.663501)
 		(property "Reference" "U2"
-			(at 21.526499 7.556499 0)
+			(at -0.063501 -0.063501 0)
 			(layer "F.SilkS")
 			(uuid "0a899516-65bd-48a9-b116-4edebbfaff6d")
 			(effects
@@ -2112,7 +1496,7 @@
 	(segment
 		(start 60.325 104.775)
 		(end 61.595 104.775)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "08a9cc0e-313f-4ff2-9004-3433e528fb7a")
@@ -2120,7 +1504,7 @@
 	(segment
 		(start 60.325 96.52)
 		(end 60.325 104.775)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "1a0ee373-ae58-4a91-8b69-05b7693a65f2")
@@ -2128,7 +1512,7 @@
 	(segment
 		(start 66.04 109.22)
 		(end 66.04 110.49)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "29e25539-00db-45aa-b9a2-ad014ab4c947")
@@ -2136,7 +1520,7 @@
 	(segment
 		(start 66.04 110.49)
 		(end 66.04 109.832)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "504bc961-352e-4f88-82ba-1ca64e8a2c75")
@@ -2144,7 +1528,7 @@
 	(segment
 		(start 61.595 104.775)
 		(end 66.04 109.22)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "6f45e128-5fca-40fd-a3af-65c179226f00")
@@ -2152,7 +1536,7 @@
 	(segment
 		(start 62.928501 77.533501)
 		(end 62.928501 93.916499)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "894850ae-5b2e-40ab-a136-14ee47f2f481")
@@ -2160,7 +1544,7 @@
 	(segment
 		(start 62.928501 93.916499)
 		(end 60.325 96.52)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "9d2981cb-ffba-4975-935a-197754777cc3")
@@ -2168,7 +1552,7 @@
 	(segment
 		(start 64.897002 75.565)
 		(end 93.98 75.565)
-		(width 0.2)
+		(width 0.5)
 		(layer "B.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "26327f43-645b-4f30-bd2f-06c6b7a3a4d7")
@@ -2176,7 +1560,7 @@
 	(segment
 		(start 62.928501 77.533501)
 		(end 64.897002 75.565)
-		(width 0.2)
+		(width 0.5)
 		(layer "B.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "b0c088d9-e804-4a15-93cc-27d6bde756cc")
@@ -2184,7 +1568,7 @@
 	(segment
 		(start 93.98 75.565)
 		(end 95.948501 77.533501)
-		(width 0.2)
+		(width 0.5)
 		(layer "B.Cu")
 		(net "Net-(U1-3V3_OUT)")
 		(uuid "b4732a76-21e0-4e71-9b7e-2af948bcc1c0")
@@ -2192,7 +1576,7 @@
 	(segment
 		(start 96.52 75.565)
 		(end 98.488501 77.533501)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "0c56abeb-3074-4940-adc2-6637733745ea")
@@ -2200,7 +1584,7 @@
 	(segment
 		(start 63.5 110.49)
 		(end 63.5 109.773)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "161d8d6d-2756-4512-981f-e59cd0fa7652")
@@ -2208,7 +1592,7 @@
 	(segment
 		(start 58.825 104.775)
 		(end 63.27 109.22)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "5a79ccdb-4f8e-4b63-9b29-a1082118583e")
@@ -2216,7 +1600,7 @@
 	(segment
 		(start 63.5 109.22)
 		(end 63.5 110.49)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "5cf0006c-3f36-4328-a493-27ddba174448")
@@ -2224,7 +1608,7 @@
 	(segment
 		(start 62.357002 75.565)
 		(end 96.52 75.565)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "6b26f916-6ae2-45b5-99b5-9360c6b7ba39")
@@ -2232,7 +1616,7 @@
 	(segment
 		(start 60.388501 77.533501)
 		(end 62.357002 75.565)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "78c0f1fd-3e74-4e52-9a65-1c91febfc621")
@@ -2240,7 +1624,7 @@
 	(segment
 		(start 60.388501 77.533501)
 		(end 60.388501 94.956499)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "a797a42f-87c8-4c8a-83bf-de823ce42b12")
@@ -2248,7 +1632,7 @@
 	(segment
 		(start 58.825 96.52)
 		(end 58.825 104.775)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "b11bdf45-f5d0-421b-ac22-aeb4033cea43")
@@ -2256,7 +1640,7 @@
 	(segment
 		(start 63.27 109.22)
 		(end 63.5 109.22)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "b5b5c16e-d4a2-411a-9dc7-5af46bdc05f6")
@@ -2264,7 +1648,7 @@
 	(segment
 		(start 60.388501 94.956499)
 		(end 58.825 96.52)
-		(width 0.2)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(U1-GND)")
 		(uuid "f3ad096c-fa38-4c34-ba8f-8ea2133700cc")
@@ -2294,44 +1678,28 @@
 		(uuid "89fb254d-3f61-4117-b983-2e05a768147c")
 	)
 	(segment
-		(start 63.5 125.73)
-		(end 63.5 127)
+		(start 68.58 108.585)
+		(end 68.58 110.49)
 		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1-D1)")
-		(uuid "ed4544e5-aed3-4aa0-9fbd-896e655721a8")
+		(layer "F.Cu")
+		(net "Net-(U1-D10)")
+		(uuid "2a4e84c7-0212-4c52-81e4-176f573ed886")
 	)
 	(segment
-		(start 68.58 109.22)
+		(start 78.168501 98.996499)
 		(end 68.58 108.585)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-D10)")
-		(uuid "02a53855-6309-4215-a2ab-419ed201db22")
+		(uuid "353d498c-397a-497c-b138-c1b02656e3e6")
 	)
 	(segment
-		(start 68.58 108.585)
+		(start 78.168501 77.533501)
 		(end 78.168501 98.996499)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-D10)")
-		(uuid "26b7005a-8c58-4758-83f1-4398380b4088")
-	)
-	(segment
-		(start 68.58 110.49)
-		(end 68.58 109.832)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-D10)")
-		(uuid "35e902a9-e463-46f6-a322-02d0c093e8cc")
-	)
-	(segment
-		(start 78.168501 98.996499)
-		(end 78.168501 77.533501)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-D10)")
-		(uuid "8608e3d1-41f0-4575-a50b-e9e376f57dc5")
+		(uuid "52441916-29b6-47de-b0c6-481773795fd7")
 	)
 	(segment
 		(start 76.2 109.22)
@@ -2342,12 +1710,12 @@
 		(uuid "1f4d4a27-bcce-4d99-a400-e573f46261f3")
 	)
 	(segment
-		(start 76.2 110.39)
-		(end 76.2 109.832)
+		(start 76.2 109.22)
+		(end 76.2 110.39)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-D7)")
-		(uuid "2640dc62-6303-403f-9bc9-963e34e79d63")
+		(uuid "721cb12d-3057-4293-b430-3288c6e970bc")
 	)
 	(segment
 		(start 83.248501 102.171499)
@@ -2382,22 +1750,6 @@
 		(uuid "ab27e514-034d-4767-a29b-48f2d4a589b4")
 	)
 	(segment
-		(start 60.96 125.83)
-		(end 60.96 127)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1-D0)")
-		(uuid "b64e1203-f398-442e-b71f-66b4040477bd")
-	)
-	(segment
-		(start 73.66 110.49)
-		(end 73.66 109.773)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-D8)")
-		(uuid "30f65339-d945-4e0b-8ca6-381d672c1f28")
-	)
-	(segment
 		(start 73.66 109.22)
 		(end 80.708501 102.171499)
 		(width 0.2)
@@ -2412,6 +1764,14 @@
 		(layer "F.Cu")
 		(net "Net-(U1-D8)")
 		(uuid "89b7f3e5-f1a0-49da-99a2-2bd0d071187e")
+	)
+	(segment
+		(start 73.66 109.22)
+		(end 73.66 110.49)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-D8)")
+		(uuid "fdecff88-0a89-45c0-8a7c-d615ce02d1b2")
 	)
 	(embedded_fonts no)
 )
